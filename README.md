@@ -1,6 +1,6 @@
 # git log --ai: first-contribution guides
 
-Two open source repos a day, and exactly how to make your first contribution to each.
+One open source repo a day, and exactly how to make your first contribution to it.
 Every guide has the same parts: a scorecard (difficulty, setup time, free beginner
 issues, time to merge, CLA, AI policy), where the code lives, how to build and test,
 how to get an issue, a real first PR from that repo, and who the repo suits.

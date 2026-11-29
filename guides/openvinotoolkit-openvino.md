@@ -166,7 +166,7 @@ evening. Expect to wait for an issue rather than grab one today.
 
 ---
 
-*git log --ai: two open source repos a day, and how to make your first
-contribution to each. Drafted with AI from public GitHub data; links and issue
+*git log --ai: one open source repo a day, and how to make your first
+contribution to it. Drafted with AI from public GitHub data; links and issue
 status are re-checked before sending. Merged a PR after reading this? Reply
 with the link, or with a repo you want covered.*
