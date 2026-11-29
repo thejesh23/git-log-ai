@@ -12,13 +12,67 @@ how to get an issue, a real first PR from that repo, and who the repo suits.
 Numbers in a guide were true when it was checked (each guide says when).
 Issues get claimed fast, so use the live links inside.
 
-## 1 repo covered
+## 10 repos covered
+
+### C#
+
+| Repo | Difficulty | Guide | Checked |
+| --- | --- | --- | --- |
+| [jellyfin/jellyfin](https://github.com/jellyfin/jellyfin) | Medium | [Jellyfin: your first C# PR to the free media server](guides/jellyfin-jellyfin.md) ([post](https://gitlogai.substack.com/p/jellyfin-your-first-c-pr-to-the-free)) | Nov 29, 2026 |
 
 ### C++
 
 | Repo | Difficulty | Guide | Checked |
 | --- | --- | --- | --- |
 | [openvinotoolkit/openvino](https://github.com/openvinotoolkit/openvino) | Hard | [OpenVINO: how to land your first PR in Intel's AI inference toolkit](guides/openvinotoolkit-openvino.md) ([post](https://gitlogai.substack.com/p/openvino-how-to-land-your-first-pr)) | Nov 29, 2026 |
+
+### Go
+
+| Repo | Difficulty | Guide | Checked |
+| --- | --- | --- | --- |
+| [rclone/rclone](https://github.com/rclone/rclone) | Easy | [rclone: your first Go PR to the 'rsync for cloud storage'](guides/rclone-rclone.md) ([post](https://gitlogai.substack.com/p/rclone-your-first-go-pr-to-the-rsync)) | Nov 29, 2026 |
+
+### Java
+
+| Repo | Difficulty | Guide | Checked |
+| --- | --- | --- | --- |
+| [jenkinsci/jenkins](https://github.com/jenkinsci/jenkins) | Medium | [Jenkins: your first Java PR to the automation server](guides/jenkinsci-jenkins.md) ([post](https://gitlogai.substack.com/p/jenkins-your-first-java-pr-to-the)) | Nov 29, 2026 |
+
+### JavaScript
+
+| Repo | Difficulty | Guide | Checked |
+| --- | --- | --- | --- |
+| [louislam/uptime-kuma](https://github.com/louislam/uptime-kuma) | Easy | [Uptime Kuma: your first PR to a 95k-star self-hosted monitor](guides/louislam-uptime-kuma.md) ([post](https://gitlogai.substack.com/p/uptime-kuma-your-first-pr-to-a-95k)) | Nov 29, 2026 |
+
+### PHP
+
+| Repo | Difficulty | Guide | Checked |
+| --- | --- | --- | --- |
+| [symfony/symfony](https://github.com/symfony/symfony) | Easy | [Symfony: your first PR to the PHP framework, starting with translations](guides/symfony-symfony.md) ([post](https://gitlogai.substack.com/p/symfony-your-first-pr-to-the-php)) | Nov 29, 2026 |
+
+### Python
+
+| Repo | Difficulty | Guide | Checked |
+| --- | --- | --- | --- |
+| [pandas-dev/pandas](https://github.com/pandas-dev/pandas) | Medium | [pandas: how to land your first PR in Python's data library](guides/pandas-dev-pandas.md) ([post](https://gitlogai.substack.com/p/pandas-how-to-land-your-first-pr)) | Nov 29, 2026 |
+
+### Ruby
+
+| Repo | Difficulty | Guide | Checked |
+| --- | --- | --- | --- |
+| [github-linguist/linguist](https://github.com/github-linguist/linguist) | Easy | [Linguist: your first PR to the code that labels every GitHub repo](guides/github-linguist-linguist.md) ([post](https://gitlogai.substack.com/p/linguist-your-first-pr-to-the-code)) | Nov 29, 2026 |
+
+### Rust
+
+| Repo | Difficulty | Guide | Checked |
+| --- | --- | --- | --- |
+| [apache/datafusion](https://github.com/apache/datafusion) | Medium | [Apache DataFusion: your first Rust PR to a SQL query engine](guides/apache-datafusion.md) ([post](https://gitlogai.substack.com/p/apache-datafusion-your-first-rust)) | Nov 29, 2026 |
+
+### TypeScript
+
+| Repo | Difficulty | Guide | Checked |
+| --- | --- | --- | --- |
+| [ghostfolio/ghostfolio](https://github.com/ghostfolio/ghostfolio) | Medium | [Ghostfolio: your first PR to an open source wealth tracker](guides/ghostfolio-ghostfolio.md) ([post](https://gitlogai.substack.com/p/ghostfolio-your-first-pr-to-an-open)) | Nov 29, 2026 |
 
 ## Want a repo covered?
 
