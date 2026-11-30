@@ -12,7 +12,14 @@ how to get an issue, a real first PR from that repo, and who the repo suits.
 Numbers in a guide were true when it was checked (each guide says when).
 Issues get claimed fast, so use the live links inside.
 
-## 10 repos covered
+## 11 repos covered
+
+### TypeScript
+
+| Repo | Difficulty | Guide | Checked |
+| --- | --- | --- | --- |
+| [ghostfolio/ghostfolio](https://github.com/ghostfolio/ghostfolio) | Medium | [Ghostfolio: your first PR to an open source wealth tracker](guides/ghostfolio-ghostfolio.md) ([post](https://gitlogai.substack.com/p/ghostfolio-your-first-pr-to-an-open)) | Nov 29, 2026 |
+| [morluto/rea](https://github.com/morluto/rea) | Medium | [REA: your first PR to the reverse-engineering toolkit for AI agents](guides/morluto-rea.md) ([post](https://gitlogai.substack.com/p/rea-your-first-pr-to-the-reverse)) | Nov 30, 2026 |
 
 ### C#
 
@@ -67,12 +74,6 @@ Issues get claimed fast, so use the live links inside.
 | Repo | Difficulty | Guide | Checked |
 | --- | --- | --- | --- |
 | [apache/datafusion](https://github.com/apache/datafusion) | Medium | [Apache DataFusion: your first Rust PR to a SQL query engine](guides/apache-datafusion.md) ([post](https://gitlogai.substack.com/p/apache-datafusion-your-first-rust)) | Nov 29, 2026 |
-
-### TypeScript
-
-| Repo | Difficulty | Guide | Checked |
-| --- | --- | --- | --- |
-| [ghostfolio/ghostfolio](https://github.com/ghostfolio/ghostfolio) | Medium | [Ghostfolio: your first PR to an open source wealth tracker](guides/ghostfolio-ghostfolio.md) ([post](https://gitlogai.substack.com/p/ghostfolio-your-first-pr-to-an-open)) | Nov 29, 2026 |
 
 ## Want a repo covered?
 
