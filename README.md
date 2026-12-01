@@ -12,7 +12,14 @@ how to get an issue, a real first PR from that repo, and who the repo suits.
 Numbers in a guide were true when it was checked (each guide says when).
 Issues get claimed fast, so use the live links inside.
 
-## 11 repos covered
+## 12 repos covered
+
+### Python
+
+| Repo | Difficulty | Guide | Checked |
+| --- | --- | --- | --- |
+| [pandas-dev/pandas](https://github.com/pandas-dev/pandas) | Medium | [pandas: how to land your first PR in Python's data library](guides/pandas-dev-pandas.md) ([post](https://gitlogai.substack.com/p/pandas-how-to-land-your-first-pr)) | Nov 29, 2026 |
+| [NVIDIA/garak](https://github.com/NVIDIA/garak) | Hard | [garak: your first PR to NVIDIA's LLM vulnerability scanner](guides/nvidia-garak.md) ([post](https://gitlogai.substack.com/p/garak-your-first-pr-to-nvidias-llm)) | Dec 1, 2026 |
 
 ### TypeScript
 
@@ -56,12 +63,6 @@ Issues get claimed fast, so use the live links inside.
 | Repo | Difficulty | Guide | Checked |
 | --- | --- | --- | --- |
 | [symfony/symfony](https://github.com/symfony/symfony) | Easy | [Symfony: your first PR to the PHP framework, starting with translations](guides/symfony-symfony.md) ([post](https://gitlogai.substack.com/p/symfony-your-first-pr-to-the-php)) | Nov 29, 2026 |
-
-### Python
-
-| Repo | Difficulty | Guide | Checked |
-| --- | --- | --- | --- |
-| [pandas-dev/pandas](https://github.com/pandas-dev/pandas) | Medium | [pandas: how to land your first PR in Python's data library](guides/pandas-dev-pandas.md) ([post](https://gitlogai.substack.com/p/pandas-how-to-land-your-first-pr)) | Nov 29, 2026 |
 
 ### Ruby
 
