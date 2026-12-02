@@ -12,7 +12,14 @@ how to get an issue, a real first PR from that repo, and who the repo suits.
 Numbers in a guide were true when it was checked (each guide says when).
 Issues get claimed fast, so use the live links inside.
 
-## 12 repos covered
+## 13 repos covered
+
+### Go
+
+| Repo | Difficulty | Guide | Checked |
+| --- | --- | --- | --- |
+| [alibaba/open-code-review](https://github.com/alibaba/open-code-review) | Easy | [OpenCodeReview: your first PR to Alibaba's AI code reviewer](guides/alibaba-open-code-review.md) ([post](https://gitlogai.substack.com/p/opencodereview-your-first-pr-to-alibabas)) | Dec 2, 2026 |
+| [rclone/rclone](https://github.com/rclone/rclone) | Easy | [rclone: your first Go PR to the 'rsync for cloud storage'](guides/rclone-rclone.md) ([post](https://gitlogai.substack.com/p/rclone-your-first-go-pr-to-the-rsync)) | Nov 29, 2026 |
 
 ### Python
 
@@ -39,12 +46,6 @@ Issues get claimed fast, so use the live links inside.
 | Repo | Difficulty | Guide | Checked |
 | --- | --- | --- | --- |
 | [openvinotoolkit/openvino](https://github.com/openvinotoolkit/openvino) | Hard | [OpenVINO: how to land your first PR in Intel's AI inference toolkit](guides/openvinotoolkit-openvino.md) ([post](https://gitlogai.substack.com/p/openvino-how-to-land-your-first-pr)) | Nov 29, 2026 |
-
-### Go
-
-| Repo | Difficulty | Guide | Checked |
-| --- | --- | --- | --- |
-| [rclone/rclone](https://github.com/rclone/rclone) | Easy | [rclone: your first Go PR to the 'rsync for cloud storage'](guides/rclone-rclone.md) ([post](https://gitlogai.substack.com/p/rclone-your-first-go-pr-to-the-rsync)) | Nov 29, 2026 |
 
 ### Java
 
