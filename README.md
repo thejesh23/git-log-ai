@@ -12,7 +12,15 @@ how to get an issue, a real first PR from that repo, and who the repo suits.
 Numbers in a guide were true when it was checked (each guide says when).
 Issues get claimed fast, so use the live links inside.
 
-## 13 repos covered
+## 14 repos covered
+
+### Python
+
+| Repo | Difficulty | Guide | Checked |
+| --- | --- | --- | --- |
+| [pandas-dev/pandas](https://github.com/pandas-dev/pandas) | Medium | [pandas: how to land your first PR in Python's data library](guides/pandas-dev-pandas.md) ([post](https://gitlogai.substack.com/p/pandas-how-to-land-your-first-pr)) | Nov 29, 2026 |
+| [python/cpython](https://github.com/python/cpython) | Medium | [CPython: your first PR to Python itself](guides/python-cpython.md) ([post](https://gitlogai.substack.com/p/cpython-your-first-pr-to-python-itself)) | Dec 3, 2026 |
+| [NVIDIA/garak](https://github.com/NVIDIA/garak) | Hard | [garak: your first PR to NVIDIA's LLM vulnerability scanner](guides/nvidia-garak.md) ([post](https://gitlogai.substack.com/p/garak-your-first-pr-to-nvidias-llm)) | Dec 1, 2026 |
 
 ### Go
 
@@ -20,13 +28,6 @@ Issues get claimed fast, so use the live links inside.
 | --- | --- | --- | --- |
 | [alibaba/open-code-review](https://github.com/alibaba/open-code-review) | Easy | [OpenCodeReview: your first PR to Alibaba's AI code reviewer](guides/alibaba-open-code-review.md) ([post](https://gitlogai.substack.com/p/opencodereview-your-first-pr-to-alibabas)) | Dec 2, 2026 |
 | [rclone/rclone](https://github.com/rclone/rclone) | Easy | [rclone: your first Go PR to the 'rsync for cloud storage'](guides/rclone-rclone.md) ([post](https://gitlogai.substack.com/p/rclone-your-first-go-pr-to-the-rsync)) | Nov 29, 2026 |
-
-### Python
-
-| Repo | Difficulty | Guide | Checked |
-| --- | --- | --- | --- |
-| [pandas-dev/pandas](https://github.com/pandas-dev/pandas) | Medium | [pandas: how to land your first PR in Python's data library](guides/pandas-dev-pandas.md) ([post](https://gitlogai.substack.com/p/pandas-how-to-land-your-first-pr)) | Nov 29, 2026 |
-| [NVIDIA/garak](https://github.com/NVIDIA/garak) | Hard | [garak: your first PR to NVIDIA's LLM vulnerability scanner](guides/nvidia-garak.md) ([post](https://gitlogai.substack.com/p/garak-your-first-pr-to-nvidias-llm)) | Dec 1, 2026 |
 
 ### TypeScript
 
