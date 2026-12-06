@@ -12,7 +12,7 @@ how to get an issue, a real first PR from that repo, and who the repo suits.
 Numbers in a guide were true when it was checked (each guide says when).
 Issues get claimed fast, so use the live links inside.
 
-## 16 repos covered
+## 17 repos covered
 
 ### Python
 
@@ -28,6 +28,7 @@ Issues get claimed fast, so use the live links inside.
 | Repo | Difficulty | Guide | Checked |
 | --- | --- | --- | --- |
 | [ghostfolio/ghostfolio](https://github.com/ghostfolio/ghostfolio) | Medium | [Ghostfolio: your first PR to an open source wealth tracker](guides/ghostfolio-ghostfolio.md) ([post](https://gitlogai.substack.com/p/ghostfolio-your-first-pr-to-an-open)) | Nov 29, 2026 |
+| [google-labs-code/stitch-skills](https://github.com/google-labs-code/stitch-skills) | Medium | [Stitch Skills: your first PR to Google's design skills for coding agents](guides/google-labs-code-stitch-skills.md) ([post](https://gitlogai.substack.com/p/stitch-skills-your-first-pr-to-googles)) | Dec 6, 2026 |
 | [morluto/rea](https://github.com/morluto/rea) | Medium | [REA: your first PR to the reverse-engineering toolkit for AI agents](guides/morluto-rea.md) ([post](https://gitlogai.substack.com/p/rea-your-first-pr-to-the-reverse)) | Nov 30, 2026 |
 | [Egonex-AI/Understand-Anything](https://github.com/Egonex-AI/Understand-Anything) | Hard | [Understand Anything: your first PR to the codebase graph plugin](guides/egonex-ai-understand-anything.md) ([post](https://gitlogai.substack.com/p/understand-anything-your-first-pr)) | Dec 5, 2026 |
 
