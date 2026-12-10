@@ -12,7 +12,7 @@ how to get an issue, a real first PR from that repo, and who the repo suits.
 Numbers in a guide were true when it was checked (each guide says when).
 Issues get claimed fast, so use the live links inside.
 
-## 18 repos covered
+## 19 repos covered
 
 ### Python
 
@@ -40,6 +40,13 @@ Issues get claimed fast, so use the live links inside.
 | [alibaba/open-code-review](https://github.com/alibaba/open-code-review) | Easy | [OpenCodeReview: your first PR to Alibaba's AI code reviewer](guides/alibaba-open-code-review.md) ([post](https://gitlogai.substack.com/p/opencodereview-your-first-pr-to-alibabas)) | Dec 2, 2026 |
 | [rclone/rclone](https://github.com/rclone/rclone) | Easy | [rclone: your first Go PR to the 'rsync for cloud storage'](guides/rclone-rclone.md) ([post](https://gitlogai.substack.com/p/rclone-your-first-go-pr-to-the-rsync)) | Nov 29, 2026 |
 
+### JavaScript
+
+| Repo | Difficulty | Guide | Checked |
+| --- | --- | --- | --- |
+| [louislam/uptime-kuma](https://github.com/louislam/uptime-kuma) | Easy | [Uptime Kuma: your first PR to a 95k-star self-hosted monitor](guides/louislam-uptime-kuma.md) ([post](https://gitlogai.substack.com/p/uptime-kuma-your-first-pr-to-a-95k)) | Nov 29, 2026 |
+| [stdlib-js/stdlib](https://github.com/stdlib-js/stdlib) | Medium | [stdlib: your first PR to JavaScript's numerical library](guides/stdlib-js-stdlib.md) ([post](https://gitlogai.substack.com/p/stdlib-your-first-pr-to-javascripts)) | Dec 10, 2026 |
+
 ### C#
 
 | Repo | Difficulty | Guide | Checked |
@@ -57,12 +64,6 @@ Issues get claimed fast, so use the live links inside.
 | Repo | Difficulty | Guide | Checked |
 | --- | --- | --- | --- |
 | [jenkinsci/jenkins](https://github.com/jenkinsci/jenkins) | Medium | [Jenkins: your first Java PR to the automation server](guides/jenkinsci-jenkins.md) ([post](https://gitlogai.substack.com/p/jenkins-your-first-java-pr-to-the)) | Nov 29, 2026 |
-
-### JavaScript
-
-| Repo | Difficulty | Guide | Checked |
-| --- | --- | --- | --- |
-| [louislam/uptime-kuma](https://github.com/louislam/uptime-kuma) | Easy | [Uptime Kuma: your first PR to a 95k-star self-hosted monitor](guides/louislam-uptime-kuma.md) ([post](https://gitlogai.substack.com/p/uptime-kuma-your-first-pr-to-a-95k)) | Nov 29, 2026 |
 
 ### PHP
 
