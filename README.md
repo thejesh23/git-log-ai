@@ -12,7 +12,7 @@ how to get an issue, a real first PR from that repo, and who the repo suits.
 Numbers in a guide were true when it was checked (each guide says when).
 Issues get claimed fast, so use the live links inside.
 
-## 19 repos covered
+## 20 repos covered
 
 ### Python
 
@@ -64,6 +64,12 @@ Issues get claimed fast, so use the live links inside.
 | Repo | Difficulty | Guide | Checked |
 | --- | --- | --- | --- |
 | [jenkinsci/jenkins](https://github.com/jenkinsci/jenkins) | Medium | [Jenkins: your first Java PR to the automation server](guides/jenkinsci-jenkins.md) ([post](https://gitlogai.substack.com/p/jenkins-your-first-java-pr-to-the)) | Nov 29, 2026 |
+
+### Lua
+
+| Repo | Difficulty | Guide | Checked |
+| --- | --- | --- | --- |
+| [PathOfBuildingCommunity/PathOfBuilding-PoE2](https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2) | Medium | [Path of Building: your first PR to the Path of Exile 2 build planner](guides/pathofbuildingcommunity-pathofbuilding-poe2.md) ([post](https://gitlogai.substack.com/p/path-of-building-your-first-pr-to)) | Dec 11, 2026 |
 
 ### PHP
 
