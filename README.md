@@ -12,7 +12,7 @@ how to get an issue, a real first PR from that repo, and who the repo suits.
 Numbers in a guide were true when it was checked (each guide says when).
 Issues get claimed fast, so use the live links inside.
 
-## 20 repos covered
+## 21 repos covered
 
 ### Python
 
@@ -46,6 +46,13 @@ Issues get claimed fast, so use the live links inside.
 | --- | --- | --- | --- |
 | [louislam/uptime-kuma](https://github.com/louislam/uptime-kuma) | Easy | [Uptime Kuma: your first PR to a 95k-star self-hosted monitor](guides/louislam-uptime-kuma.md) ([post](https://gitlogai.substack.com/p/uptime-kuma-your-first-pr-to-a-95k)) | Nov 29, 2026 |
 | [stdlib-js/stdlib](https://github.com/stdlib-js/stdlib) | Medium | [stdlib: your first PR to JavaScript's numerical library](guides/stdlib-js-stdlib.md) ([post](https://gitlogai.substack.com/p/stdlib-your-first-pr-to-javascripts)) | Dec 10, 2026 |
+
+### Rust
+
+| Repo | Difficulty | Guide | Checked |
+| --- | --- | --- | --- |
+| [AlexsJones/llmfit](https://github.com/AlexsJones/llmfit) | Medium | [llmfit: your first PR to the AI model fit checker](guides/alexsjones-llmfit.md) ([post](https://gitlogai.substack.com/p/llmfit-your-first-pr-to-the-ai-model)) | Dec 13, 2026 |
+| [apache/datafusion](https://github.com/apache/datafusion) | Medium | [Apache DataFusion: your first Rust PR to a SQL query engine](guides/apache-datafusion.md) ([post](https://gitlogai.substack.com/p/apache-datafusion-your-first-rust)) | Nov 29, 2026 |
 
 ### C#
 
@@ -82,12 +89,6 @@ Issues get claimed fast, so use the live links inside.
 | Repo | Difficulty | Guide | Checked |
 | --- | --- | --- | --- |
 | [github-linguist/linguist](https://github.com/github-linguist/linguist) | Easy | [Linguist: your first PR to the code that labels every GitHub repo](guides/github-linguist-linguist.md) ([post](https://gitlogai.substack.com/p/linguist-your-first-pr-to-the-code)) | Nov 29, 2026 |
-
-### Rust
-
-| Repo | Difficulty | Guide | Checked |
-| --- | --- | --- | --- |
-| [apache/datafusion](https://github.com/apache/datafusion) | Medium | [Apache DataFusion: your first Rust PR to a SQL query engine](guides/apache-datafusion.md) ([post](https://gitlogai.substack.com/p/apache-datafusion-your-first-rust)) | Nov 29, 2026 |
 
 ## Want a repo covered?
 
