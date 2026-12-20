@@ -12,7 +12,7 @@ how to get an issue, a real first PR from that repo, and who the repo suits.
 Numbers in a guide were true when it was checked (each guide says when).
 Issues get claimed fast, so use the live links inside.
 
-## 23 repos covered
+## 24 repos covered
 
 ### Python
 
@@ -55,6 +55,12 @@ Issues get claimed fast, so use the live links inside.
 | --- | --- | --- | --- |
 | [AlexsJones/llmfit](https://github.com/AlexsJones/llmfit) | Medium | [llmfit: your first PR to the AI model fit checker](guides/alexsjones-llmfit.md) ([post](https://gitlogai.substack.com/p/llmfit-your-first-pr-to-the-ai-model)) | Dec 13, 2026 |
 | [apache/datafusion](https://github.com/apache/datafusion) | Medium | [Apache DataFusion: your first Rust PR to a SQL query engine](guides/apache-datafusion.md) ([post](https://gitlogai.substack.com/p/apache-datafusion-your-first-rust)) | Nov 29, 2026 |
+
+### C
+
+| Repo | Difficulty | Guide | Checked |
+| --- | --- | --- | --- |
+| [MudBlazor/MudBlazor](https://github.com/MudBlazor/MudBlazor) | Easy | [MudBlazor: your first PR to the Blazor component library](guides/mudblazor-mudblazor.md) ([post](https://gitlogai.substack.com/p/mudblazor-your-first-pr-to-the-blazor)) | Dec 20, 2026 |
 
 ### C#
 
