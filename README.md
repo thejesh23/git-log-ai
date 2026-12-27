@@ -12,7 +12,7 @@ how to get an issue, a real first PR from that repo, and who the repo suits.
 Numbers in a guide were true when it was checked (each guide says when).
 Issues get claimed fast, so use the live links inside.
 
-## 25 repos covered
+## 26 repos covered
 
 ### Python
 
@@ -25,6 +25,7 @@ Issues get claimed fast, so use the live links inside.
 | [mlflow/mlflow](https://github.com/mlflow/mlflow) | Medium | [MLflow: get an issue assigned first, then send your PR](guides/mlflow-mlflow.md) ([post](https://gitlogai.substack.com/p/mlflow-get-an-issue-assigned-first)) | Dec 25, 2026 |
 | [pandas-dev/pandas](https://github.com/pandas-dev/pandas) | Medium | [pandas: how to land your first PR in Python's data library](guides/pandas-dev-pandas.md) ([post](https://gitlogai.substack.com/p/pandas-how-to-land-your-first-pr)) | Nov 29, 2026 |
 | [python/cpython](https://github.com/python/cpython) | Medium | [CPython: your first PR to Python itself](guides/python-cpython.md) ([post](https://gitlogai.substack.com/p/cpython-your-first-pr-to-python-itself)) | Dec 3, 2026 |
+| [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) | Medium | [Freefall: your fix lands as a co-author, not a merge](guides/walidboulanouar-freefall.md) ([post](https://gitlogai.substack.com/p/freefall-your-fix-lands-as-a-co-author)) | Dec 27, 2026 |
 | [NVIDIA/garak](https://github.com/NVIDIA/garak) | Hard | [garak: your first PR to NVIDIA's LLM vulnerability scanner](guides/nvidia-garak.md) ([post](https://gitlogai.substack.com/p/garak-your-first-pr-to-nvidias-llm)) | Dec 1, 2026 |
 
 ### TypeScript
