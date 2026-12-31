@@ -12,7 +12,7 @@ how to get an issue, a real first PR from that repo, and who the repo suits.
 Numbers in a guide were true when it was checked (each guide says when).
 Issues get claimed fast, so use the live links inside.
 
-## 28 repos covered
+## 29 repos covered
 
 ### Python
 
@@ -39,19 +39,20 @@ Issues get claimed fast, so use the live links inside.
 | [morluto/rea](https://github.com/morluto/rea) | Medium | [REA: your first PR to the reverse-engineering toolkit for AI agents](guides/morluto-rea.md) ([post](https://gitlogai.substack.com/p/rea-your-first-pr-to-the-reverse)) | Nov 30, 2026 |
 | [Egonex-AI/Understand-Anything](https://github.com/Egonex-AI/Understand-Anything) | Hard | [Understand Anything: your first PR to the codebase graph plugin](guides/egonex-ai-understand-anything.md) ([post](https://gitlogai.substack.com/p/understand-anything-your-first-pr)) | Dec 5, 2026 |
 
+### JavaScript
+
+| Repo | Difficulty | Guide | Checked |
+| --- | --- | --- | --- |
+| [jason5ng32/MyIP](https://github.com/jason5ng32/MyIP) | Easy | [MyIP: your first PR can be two lines](guides/jason5ng32-myip.md) ([post](https://gitlogai.substack.com/p/myip-your-first-pr-can-be-two-lines)) | Dec 30, 2026 |
+| [louislam/uptime-kuma](https://github.com/louislam/uptime-kuma) | Easy | [Uptime Kuma: your first PR to a 95k-star self-hosted monitor](guides/louislam-uptime-kuma.md) ([post](https://gitlogai.substack.com/p/uptime-kuma-your-first-pr-to-a-95k)) | Nov 29, 2026 |
+| [stdlib-js/stdlib](https://github.com/stdlib-js/stdlib) | Medium | [stdlib: your first PR to JavaScript's numerical library](guides/stdlib-js-stdlib.md) ([post](https://gitlogai.substack.com/p/stdlib-your-first-pr-to-javascripts)) | Dec 10, 2026 |
+
 ### Go
 
 | Repo | Difficulty | Guide | Checked |
 | --- | --- | --- | --- |
 | [alibaba/open-code-review](https://github.com/alibaba/open-code-review) | Easy | [OpenCodeReview: your first PR to Alibaba's AI code reviewer](guides/alibaba-open-code-review.md) ([post](https://gitlogai.substack.com/p/opencodereview-your-first-pr-to-alibabas)) | Dec 2, 2026 |
 | [rclone/rclone](https://github.com/rclone/rclone) | Easy | [rclone: your first Go PR to the 'rsync for cloud storage'](guides/rclone-rclone.md) ([post](https://gitlogai.substack.com/p/rclone-your-first-go-pr-to-the-rsync)) | Nov 29, 2026 |
-
-### JavaScript
-
-| Repo | Difficulty | Guide | Checked |
-| --- | --- | --- | --- |
-| [louislam/uptime-kuma](https://github.com/louislam/uptime-kuma) | Easy | [Uptime Kuma: your first PR to a 95k-star self-hosted monitor](guides/louislam-uptime-kuma.md) ([post](https://gitlogai.substack.com/p/uptime-kuma-your-first-pr-to-a-95k)) | Nov 29, 2026 |
-| [stdlib-js/stdlib](https://github.com/stdlib-js/stdlib) | Medium | [stdlib: your first PR to JavaScript's numerical library](guides/stdlib-js-stdlib.md) ([post](https://gitlogai.substack.com/p/stdlib-your-first-pr-to-javascripts)) | Dec 10, 2026 |
 
 ### Rust
 
